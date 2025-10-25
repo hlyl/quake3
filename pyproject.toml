@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pyquake3"
+version = "0.1.0"
+description = "Python library for querying Quake 3 servers"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "GPL-2.0-or-later"}
+authors = [
+    {name = "Gerald Kaszuba"},
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Games/Entertainment :: First Person Shooters",
+]
+
+[project.urls]
+Homepage = "http://misc.slowchop.com/misc/wiki/pyquake3"
+
+[tool.uv]
+dev-dependencies = []
